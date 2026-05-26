@@ -1,0 +1,9 @@
+﻿venv/
+storage/
+repos/
+__pycache__/
+*.pth
+*.pt
+*.tar
+*.tr
+*.npy

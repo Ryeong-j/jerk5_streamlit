@@ -1,0 +1,35 @@
+# --- Web UI ---
+streamlit>=1.32
+
+# --- Core ML ---
+torch>=2.0
+torchvision>=0.15
+numpy>=1.23
+opencv-python>=4.8
+pandas>=2.0
+scipy>=1.10
+tqdm>=4.65
+einops>=0.6
+timm>=0.9
+
+# --- mmpose / mmdet (Step 1: ViTPose + RTMDet) ---
+# install separately with `mim`:
+#   pip install -U openmim
+#   mim install mmengine "mmcv>=2.0.0" "mmdet>=3.0.0" "mmpose>=1.1.0"
+
+# --- mmaction2 (STGCN++ backbone for classifier) ---
+# install separately with `mim`:
+#   mim install "mmaction2>=1.2.0"
+
+# --- Step 2.5 SynSP ---
+torch-dct>=0.1.6
+
+# --- Barbell pipeline (4-stage YOLO + CoTracker3) ---
+ultralytics>=8.3.0
+imageio>=2.30
+imageio-ffmpeg>=0.4.9
+openpyxl>=3.1            # team's pipeline reads xlsx metadata in batch mode
+
+# --- Misc ---
+av>=10.0                 # PyAV fallback for AV1/HEVC video decoding
+gdown>=5.1               # auto-download MotionAGFormer / SynSP / YOLO checkpoints
